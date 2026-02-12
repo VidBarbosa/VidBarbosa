@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://res.cloudinary.com/dm3stbrhe/image/upload/v1770753398/image4_hg92dd.png" alt="Banner - David Leonardo Barbosa" width="100%"/>
+  <img src="https://res.cloudinary.com/dm3stbrhe/image/upload/v1770920333/linkedin-banner-david-leonardo-barbosa_afldvw.png" alt="Banner - David Leonardo Barbosa" width="100%"/>
 </p>
 
 # 👋 Hi, I’m **David Leonardo Barbosa**
